@@ -1,0 +1,11 @@
+services:
+  - type: web
+    name: arabic-accessibility-api
+    runtime: docker
+    plan: free
+    healthCheckPath: /v1/health
+    envVars:
+      - key: RAPIDAPI_PROXY_SECRET
+        sync: false
+      - key: DAILY_CAP
+        value: "300"
